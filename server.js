@@ -18,26 +18,33 @@ app.get("/", (req, res) => {
 });
 
 // API route
-app.get("/api/listings", (req, res) => {
+app.get("/api/listings", async (req, res) => {
 
-    const listings = [
-        {
-            id: 1,
-            dishName: "Pastitsio",
-            portions: 3,
-            pickupLocation: "Library",
-            pickupTime: "18:00"
-        },
-        {
-            id: 2,
-            dishName: "Lentil Soup",
-            portions: 1,
-            pickupLocation: "Dorm A",
-            pickupTime: "19:00"
-        }
-    ];
+    try {
 
-    res.json(listings);
+        const result = await pool.query(`
+            SELECT
+                mi.id,
+                m.title,
+                m.description,
+                mi.portions_available,
+                mi.pickup_time_start
+            FROM meal_instances mi
+            JOIN meals m
+                ON mi.meal_id = m.id
+            WHERE mi.archived_at IS NULL
+        `);
+
+        res.json(result.rows);
+
+    } catch (error) {
+
+        console.error(error);
+
+        res.status(500).json({
+            error: "Failed to fetch listings"
+        });
+    }
 });
 
 app.get("/test-db", async (req, res) => {

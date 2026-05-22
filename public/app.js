@@ -14,7 +14,7 @@ loadBtn.addEventListener("click", async () => {
         const li = document.createElement("li");
 
         li.textContent =
-            `${listing.dishName} | Portions: ${listing.portions}`;
+            `${listing.title} | Portions: ${listing.portions_available}`;
 
         listingsContainer.appendChild(li);
     });
