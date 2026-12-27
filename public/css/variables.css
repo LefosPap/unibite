@@ -1,0 +1,40 @@
+:root {
+    /* ================== Colors ================== */
+
+    --color-background: #FAF5EE;
+    --color-surface: #FFFFFF;
+
+    --color-text: #312E2B;
+    --color-text-hover: #6B645E;
+    --color-text-active: #8F8780;
+    --color-link: #5654C7;
+    --color-link-hover: #7977E4;
+    --color-link-active: #9A99E7;
+    --color-on-primary: #FFFFFF;
+
+    --color-border: #CEC4B4;
+
+    /* ========= Gradients ========= */
+
+    --gradient-primary: linear-gradient(
+        90deg,
+        #5654C7 10%,
+        #8BA9DA 90%
+    );
+
+     /* ========= Shadows ========= */
+
+    --shadow-primary:
+        0 8px 18px rgba(37, 99, 235, 0.18);
+
+    --shadow-secondary:
+        0 8px 18px rgb(177, 164, 145, 0.18);
+    
+    /* ================== Typography ================== */
+
+    --font-family: "Inter", sans-serif;
+
+    --font-size-default: 1rem;
+    --font-size-large: 1.2rem; 
+
+}

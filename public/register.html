@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Εγγραφή | UniBite</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/button.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+    <header class="auth-header">
+        <a href="index.html" class="auth-header__back" aria-label="Πίσω στο UniBite">
+            <span aria-hidden="true">⟵</span>
+            <span class="auth-header__text">Πίσω στο UniBite</span>
+        </a>
+    </header>
+
+    <main class="auth">
+        <img src="assets/unibite_text_logo.png" alt="UniBite" class="auth__logo">
+
+        <h1 class="auth__title">Κάντε Εγγραφή</h1>
+        <p class="auth__subtitle">
+            Έχετε ήδη λογαριασμό;
+            <a href="login.html" class="auth__link">Συνδεθείτε.</a>
+        </p>
+
+        <form class="auth__form" method="post">
+            <div class="auth__field">
+                <label for="email" class="auth__label">Email</label>
+                <input
+                    id="email"
+                    name="email"
+                    class="auth__input"
+                    type="email"
+                    autocomplete="email"
+                    required>
+            </div>
+
+            <div class="auth__field">
+                <label for="username" class="auth__label">Όνομα Χρήστη</label>
+                <input
+                    id="username"
+                    name="username"
+                    class="auth__input"
+                    type="text"
+                    autocomplete="username"
+                    required>
+            </div>
+
+            <div class="auth__field">
+                <label for="password" class="auth__label">Κωδικός</label>
+                <input
+                    id="password"
+                    name="password"
+                    class="auth__input"
+                    type="password"
+                    autocomplete="new-password"
+                    required>
+            </div>
+
+            <div class="auth__field">
+                <label for="confirm-password" class="auth__label">Επιβεβαίωση Κωδικού</label>
+                <input
+                    id="confirm-password"
+                    name="confirm-password"
+                    class="auth__input"
+                    type="password"
+                    autocomplete="new-password"
+                    required>
+            </div>
+
+            <button class="button button--primary auth__button" type="submit">
+                Εγγραφή
+            </button>
+        </form>
+    </main>
+</body>
+</html>
